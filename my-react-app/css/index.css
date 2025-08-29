@@ -1,0 +1,282 @@
+@font-face {
+  font-family: "noto sans";
+  src: url("../fonts/NotoSans-VariableFont_wdth\,wght.ttf");
+}
+
+svg{scale: 0.81;width: 170px;}
+
+html{
+    background: linear-gradient(180deg, #040918 0%, #091540 100%) no-repeat;
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-family: "noto sans";
+}
+
+
+   header {
+  display: flex;
+  justify-content: space-between;
+  background-color: hsl(226, 25%, 17%);
+  padding-right: 10px;
+  height: 60px;
+  align-items: center;
+  width: 930px;
+  margin-top: 25px;
+  border-radius: 18px;
+}
+
+button{
+    background-color: hsl(225, 23%, 24%);
+    border-radius: 5px;
+    border: white;
+    color: white;
+    cursor: pointer;
+}
+
+body{
+    max-width: 1440px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+img {
+  height: 65%;
+}
+#root {
+  width: 92%;
+  display: grid;
+  gap: 1px;
+  justify-content: center;
+  grid: 94px/auto;
+}
+
+main {padding-top: 30px;}
+/*----------------------navigation section ------------------------------------------*/
+nav h2 {
+    font-size: 1.6em;
+}
+
+section {
+    padding-top: 18px;
+    display: grid;
+    grid: auto / auto auto auto;
+    grid-gap: 10px;
+}
+
+.nav-buttons {
+    height: 39px;
+    width: 257px;
+    display: inline-flex;
+    justify-content: space-around;
+}
+
+nav-buttons > button {
+    color:white
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    height: 55px;
+    align-items: center;
+}
+
+
+button#Active-button {
+    width: 79px;
+    margin-left: 8px;
+}
+
+div.nav-buttons > button {
+    border-radius: 30px;
+}
+
+
+
+
+
+button#Inactive-button {
+    margin-left: 6px;
+    width: 89px;
+}
+
+
+/*--------------------------Extension-------------------------------------*/
+.Extension {
+    height: 158px;
+    display: inline-grid;
+    justify-content: space-between;
+    width: 305px;
+    border-radius: 17px;
+    background-color: hsl(226, 25%, 17%);
+    border: hsl(226, 11%, 37%);
+    border-style: solid;
+    border-width: 0.5px;
+    align-content: space-around;
+}
+
+
+
+p#Extension-discritpion {
+    font-size: 12px;
+    margin: 5px 0 0 0;
+    line-height: 18px;
+}
+
+.Extension-Butttons  button {
+    border: white;
+    border-radius: 8px;
+}
+
+button#Remove-button {
+    margin-left: 16px;
+    width: 72px;
+    height: 30px;
+    margin-top: 1px;
+    border-radius: 15px;
+    border-style: solid;
+    background-color: hsl(226, 25%, 17%);
+    border-width: 0.1px;
+    border-color: hsl(226, 11%, 37%);
+    font-weight: 500;
+}
+
+
+button#All-button {
+    width: 50px;
+    margin-left: 21px;
+}
+
+button#Active-button {
+    width: 79px;
+    margin-left: 8px;
+}
+
+div.nav-buttons > button {
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+
+
+
+
+button#Inactive-button {
+    margin-left: 6px;
+    width: 89px;
+}
+
+img.Extension-image {
+    height: 54px;
+    margin-left: 16px;
+    margin-top: 7px;
+    width: 48px;
+}
+
+h3#Extension-name {
+    margin: 0px 0px 0px 0px;
+    font-size: 16px;
+}
+
+.Extension-content div {
+    margin: 10px 0px 0px 14px;
+    width: 213px;
+    display: block;
+}
+
+.Extension-Buttons {
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    width: 105%;
+    align-items: flex-start;
+}
+
+.Extension-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+
+#Remove-button:hover {
+    background-color: hsl(3, 71%, 56%);
+    color: hsl(225, 23%, 24%);
+    transition: 0.4s;
+    font-weight: 700;
+}
+
+button#Remove-button:focus {
+    background-color: hsl(226, 11%, 37%);
+    border-color: hsl(3, 71%, 56%);
+    border-width: 1.7px;
+}
+
+
+
+.switch {
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+  scale: 0.5;
+  margin-bottom: 16px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: hsl(3, 86%, 64%);
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
