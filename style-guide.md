@@ -13,10 +13,10 @@ The designs were created to the following widths:
 
 ### Neutral
 
-- **Neutral 900**: `hsl(227, 75%, 14%)`
-- **Neutral 800**: `hsl(226, 25%, 17%)`
-- **Neutral 700**: `hsl(225, 23%, 24%)`
-- **Neutral 600**: `hsl(226, 11%, 37%)`
+- **Neutral 900**: `hsl(227, 75%, 14%)` this is 
+- **Neutral 800**: `hsl(226, 25%, 17%)` extensions and their buttons background color
+- **Neutral 700**: `hsl(225, 23%, 24%)` 
+- **Neutral 600**: `hsl(226, 11%, 37%)`border color for extensions and their buttons
 - **Neutral 300**: `hsl(0, 0%, 78%)`
 - **Neutral 200**: `hsl(217, 61%, 90%)`
 - **Neutral 100**: `hsl(0, 0%, 93%)`

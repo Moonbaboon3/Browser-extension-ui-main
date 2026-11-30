@@ -3,11 +3,35 @@
   src: url("../fonts/NotoSans-VariableFont_wdth\,wght.ttf");
 }
 
+:root {
+    --bg-primary: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+    --font-color: hsl(227, 75%, 14%);
+    --bg-secondary:hsl(200, 60%, 99%);
+    --bg-third: hsl(0, 0%, 78%);
+    --bg-nav-btns: hsl(0, 0%, 93%);
+    --clicked-nav-btn: hsl(3, 77%, 44%);
+    --clicked-btn-font:hsl(225, 23%, 24%) ;
+}
+
+[data-theme = "dark"]{
+    --bg-primary: linear-gradient(180deg, #040918 0%, #091540 100%);
+    --font-color:white;
+    --bg-secondary:hsl(226, 25%, 17%);
+    --bg-third:hsl(226, 11%, 37%);
+    --bg-nav-btns:hsl(225, 23%, 24%);
+    --clicked-nav-btn:hsl(3, 86%, 64%);
+    --clicked-btn-font:hsl(200, 60%, 99%) ;
+    
+}
+
+@media (prefers-color-scheme: dark){
+
+}
 svg{scale: 0.81;width: 170px;}
 
 html{
-    background: linear-gradient(180deg, #040918 0%, #091540 100%) no-repeat;
-    color: white;
+    background: var(--bg-primary) no-repeat;
+    color: var(--font-color);
     display: flex;
     justify-content: center;
     font-family: "noto sans";
@@ -19,7 +43,7 @@ html{
 header {
     display: flex;
     justify-content: space-between;
-    background-color: hsl(226, 25%, 17%);
+    background-color: var(--bg-secondary);
     height: 60px;
     align-items: center;
     width: 950px;
@@ -40,10 +64,10 @@ button > img {
 }
 
 button{
-    background-color: hsl(225, 23%, 24%);
+    background-color: var(--bg-nav-btns);
     border-radius: 5px;
     border: white;
-    color: white;
+    color: var(--font-color);
     cursor: pointer;
 }
 
@@ -79,7 +103,7 @@ section {
     grid-gap: 10px;
     overflow-y: auto;
     max-height: 70vh;
-    scrollbar-width: thin; /* Options: auto, thin, none */
+    scrollbar-width: thin; 
     scrollbar-color: hsl(226, 25%, 17%) #f1f1f1;
 }
 
@@ -114,10 +138,6 @@ div.nav-buttons > button {
     border-radius: 30px;
 }
 
-
-
-
-
 button#Inactive-button {
     margin-left: 6px;
     width: 89px;
@@ -131,8 +151,8 @@ button#Inactive-button {
     justify-content: space-between;
     width: 305px;
     border-radius: 17px;
-    background-color: hsl(226, 25%, 17%);
-    border: hsl(226, 11%, 37%);
+    background-color: var(--bg-secondary);
+    border: var(--bg-third);
     border-style: solid;
     border-width: 0.5px;
     align-content: space-around;
@@ -158,9 +178,9 @@ button#Remove-button {
     margin-top: 1px;
     border-radius: 15px;
     border-style: solid;
-    background-color: hsl(226, 25%, 17%);
+    background-color: var(--bg-secondary);
     border-width: 0.1px;
-    border-color: hsl(226, 11%, 37%);
+    border-color: var(--bg-third);
     font-weight: 500;
 }
 
@@ -230,7 +250,7 @@ h3#Extension-name {
 }
 
 button#Remove-button:focus {
-    background-color: hsl(226, 11%, 37%);
+    background-color: var(--bg-third);
     border-color: hsl(3, 71%, 56%);
     border-width: 1.7px;
 }

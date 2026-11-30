@@ -10,7 +10,6 @@ export default function Main()
     const [showActive , setShowActive ]  = React.useState(false)
     const [showInactive, setShowInactive] = React.useState(false)
 
-    console.log("Hello")
     const extensionlists = extensions.map((extension) => {
         
         return (<Extension 
@@ -29,22 +28,20 @@ export default function Main()
     
     
     const styleClicked= {
-        backgroundColor : "hsl(3, 86%, 64%)", 
-        color : "hsl(225, 23%, 24%)"
+        backgroundColor : "var(--clicked-nav-btn)", 
+        color : "var(--font-color)"
     };
 
     const style = {
-        backgroundColor: "hsl(225, 23%, 24%)",
-        color: "white"
+        backgroundColor: "var(--bg-nav-btns)",
+        color: "var(--clicked-btn-font)"
     };
-    
+
     function toggleActivity(id)
     {
         setExtensions(prevExtension => prevExtension.map(item =>{
             return (item.name === id?( {...item , isActive : !item.isActive}): item)
-        }))
-        
-        
+        }))  
     }
     
     function removeExtension(id)
@@ -54,7 +51,6 @@ export default function Main()
         }))
     }
     
-
 
     function showAll()
     {

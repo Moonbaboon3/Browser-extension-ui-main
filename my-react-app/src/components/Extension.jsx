@@ -10,8 +10,7 @@ export default function Extension(props)
                 <div>
                     <h3 id="Extension-name">{props.name}</h3>
                     <p id="Extension-discritpion">{props.description}</p>
-                </div>
-               
+                </div>    
             </div>
             <div className="Extension-Buttons">
                 <button id="Remove-button" onClick={props.removeExtension}>Remove</button>

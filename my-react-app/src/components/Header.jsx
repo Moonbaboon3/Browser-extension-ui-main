@@ -1,7 +1,7 @@
 
 import sun from "../assets/icon-sun.svg"
 
-export default function Header()
+export default function Header(props)
 {
     return (
         <header>
@@ -14,7 +14,7 @@ export default function Header()
                     <clipPath id="a"><path fill="#fff" d="M0 0h40v41H0z"/></clipPath>
                 </defs>
             </svg>
-            <button><img src={sun}></img></button>
+            <button><img src={sun} onClick={props.toggleTheme}></img></button>
         </header>
     )
 }
