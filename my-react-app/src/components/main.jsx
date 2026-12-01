@@ -29,12 +29,12 @@ export default function Main()
     
     const styleClicked= {
         backgroundColor : "var(--clicked-nav-btn)", 
-        color : "var(--font-color)"
+        color : "var(--clicked-btn-font)"
     };
 
     const style = {
         backgroundColor: "var(--bg-nav-btns)",
-        color: "var(--clicked-btn-font)"
+        color: "var(--font-color)"
     };
 
     function toggleActivity(id)

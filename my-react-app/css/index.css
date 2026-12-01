@@ -8,9 +8,10 @@
     --font-color: hsl(227, 75%, 14%);
     --bg-secondary:hsl(200, 60%, 99%);
     --bg-third: hsl(0, 0%, 78%);
-    --bg-nav-btns: hsl(0, 0%, 93%);
+    --bg-nav-btns: hsl(200, 60%, 99%);
     --clicked-nav-btn: hsl(3, 77%, 44%);
-    --clicked-btn-font:hsl(225, 23%, 24%) ;
+    --clicked-btn-font:hsl(200, 60%, 99%)  ;
+    --header-btn:hsl(0, 0%, 93%)
 }
 
 [data-theme = "dark"]{
@@ -20,14 +21,19 @@
     --bg-third:hsl(226, 11%, 37%);
     --bg-nav-btns:hsl(225, 23%, 24%);
     --clicked-nav-btn:hsl(3, 86%, 64%);
-    --clicked-btn-font:hsl(200, 60%, 99%) ;
-    
+    --clicked-btn-font:hsl(225, 23%, 24%) ;
+    --header-btn: var(--bg-nav-btns);
 }
 
 @media (prefers-color-scheme: dark){
 
 }
+
 svg{scale: 0.81;width: 170px;}
+
+svg > path {
+    fill: var(--font-color);
+}
 
 html{
     background: var(--bg-primary) no-repeat;
@@ -36,7 +42,6 @@ html{
     justify-content: center;
     font-family: "noto sans";
     overflow: hidden;
-   
 }
 
 /*---------------------------------header------------------------------------*/
@@ -56,6 +61,7 @@ header > button {
     margin-right: 10px;
     height: 70%;
     width: 45px;
+    background-color: var(--header-btn);
 }
 
 button > img {
@@ -159,7 +165,6 @@ button#Inactive-button {
 }
 
 
-
 p#Extension-discritpion {
     font-size: 12px;
     margin: 5px 0 0 0;
@@ -244,7 +249,7 @@ h3#Extension-name {
 
 #Remove-button:hover {
     background-color: hsl(3, 71%, 56%);
-    color: hsl(225, 23%, 24%);
+    color: var(--bg-nav-btns);
     transition: 0.4s;
     font-weight: 700;
 }

@@ -1,7 +1,8 @@
 import Header from "./components/Header";
 import Main from "./components/main";
 import React from "react";
-
+import sun from "./assets/icon-sun.svg"
+import moon from "./assets/icon-moon.svg"
 
 
 export default function App()
@@ -17,14 +18,19 @@ export default function App()
         localStorage.setItem('theme', theme);
     }, [theme])
   
-  console.log("theme called :", theme)  
   function toggleTheme(){
         setTheme((prev) => (prev === 'dark' ? 'light' :'dark'));
     }
+
+  function getIcon(){
+    console.log(theme);
+    return theme === 'dark' ? sun : moon;
+
+  }
     
   return(
 <>
-  <Header toggleTheme = {toggleTheme}/>
+  <Header toggleTheme = {toggleTheme} icon={getIcon()}/>
   <Main/>
 </>)
 
