@@ -63,6 +63,14 @@ export default function Main()
 
     }
 
+    function msg(string){
+        return(
+            <h2 className="Empty-list">
+                {string}
+            </h2>
+        )
+    }
+
     return(
         <main>
             <nav>
@@ -74,7 +82,7 @@ export default function Main()
                 </div>
             </nav>
             <section>
-                {returnCurrTab()}
+                {extensionlists.length === 0? msg('Extension list is empty....')  :  returnCurrTab()}
             </section>
         </main>
     )

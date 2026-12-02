@@ -3,6 +3,7 @@
   src: url("../fonts/NotoSans-VariableFont_wdth\,wght.ttf");
 }
 
+
 :root {
     --bg-primary: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
     --font-color: hsl(227, 75%, 14%);
@@ -27,10 +28,6 @@
     --btn-hvr:var(--bg-third)
 }
 
-@media (prefers-color-scheme: dark){
-
-}
-
 svg{scale: 0.81;width: 170px;}
 
 svg > path {
@@ -53,7 +50,8 @@ header {
     background-color: var(--bg-secondary);
     height: 60px;
     align-items: center;
-    width: 950px;
+    width: 100%;
+    max-width: 950px;
     border-radius: 18px;
     align-self: center;
     justify-self: center;
@@ -111,7 +109,7 @@ nav h2 {
 section {
     padding-top: 18px;
     display: grid;
-    grid: auto / auto auto auto;
+    grid-template-columns: repeat(3, minmax(0,1fr));
     grid-gap: 10px;
     overflow-y: auto;
     max-height: 70vh;
@@ -119,7 +117,9 @@ section {
     scrollbar-color: hsl(226, 25%, 17%) #f1f1f1;
 }
 
-
+h2.Empty-list {
+    font-size: 22px;
+}
 
 .nav-buttons {
     height: 39px;
@@ -136,6 +136,9 @@ nav {
     align-items: center;
 }
 
+nav > h2{
+    margin: 0;
+}
 
 button#Active-button {
     width: 79px;
@@ -175,7 +178,9 @@ button#Inactive-button {
     height: 158px;
     display: inline-grid;
     justify-content: space-between;
-    width: 305px;
+    width: 100%;
+    min-width: 0;
+    max-width: 305px;
     border-radius: 17px;
     background-color: var(--bg-secondary);
     border: var(--bg-third);
@@ -248,15 +253,17 @@ h3#Extension-name {
 
 .Extension-content div {
     margin: 10px 0px 0px 14px;
-    width: 213px;
+    width: auto;
     display: block;
+    flex: 1;
+    min-width: 0;
 }
 
 .Extension-Buttons {
     height: 45px;
     display: flex;
     justify-content: space-between;
-    width: 105%;
+    width: 100%;
     align-items: flex-start;
 }
 
@@ -288,6 +295,7 @@ button#Remove-button:focus {
   height: 34px;
   scale: 0.5;
   margin-bottom: 16px;
+  position: relative;
 }
 
 /* Hide default HTML checkbox */
@@ -323,7 +331,11 @@ button#Remove-button:focus {
 }
 
 input:checked + .slider {
-  background-color: hsl(3, 86%, 64%);
+  background-color: hsl(3, 71%, 56%);
+}
+
+input:checked + .slider:hover{
+    background-color: hsl(3, 86%, 64%);
 }
 
 input:focus + .slider {
@@ -345,3 +357,45 @@ input:checked + .slider:before {
   border-radius: 50%;
 }
 
+
+@media (max-width: 1024px){
+    section{
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+    .Extension{
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+    
+}
+
+
+@media (max-width:768px){
+    html {
+    overflow-y: auto;
+    overflow-x: hidden;
+    }
+    body{
+        width: 100%;
+    }
+    header{
+        min-width: 120px;
+    }
+
+    main{padding:0}
+    section{
+        grid-template-columns: 1fr;
+        max-height: none;
+        overflow-y: visible;
+    }
+    nav{
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+    .Extension{
+        width: 100%;
+        max-width: 100%;
+    }
+}

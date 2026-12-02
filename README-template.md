@@ -50,7 +50,9 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 
 ## My process
 - For the nav bar buttons hover and focus properties , i had to drop the react inline styling and rely on css class
-- And I found the 3 boolean react states for dynamic rendering not the best way to do it , so i replaced them with 1 string state 
+- And I found the 3 boolean react states for dynamic rendering not the best way to do it , so i replaced them with 1 string state (activeTab)
+- Then I added css class .defaultStyle and .clickedStyle and by checking activeTab state apply add the required classname on the nav button
+- 
 
 ### Built with
 
