@@ -5,10 +5,8 @@ import Data from "../data.json"
 
 export default function Main()
 {
-    
+    const[activeTab,setActiveTab] = React.useState('All')
     const [extensions, setExtensions] = React.useState( Data)
-    const [showActive , setShowActive ]  = React.useState(false)
-    const [showInactive, setShowInactive] = React.useState(false)
 
     const extensionlists = extensions.map((extension) => {
         
@@ -26,16 +24,6 @@ export default function Main()
     let activeLists = extensionlists.filter(item => {return item.props.isActive})
     let inactiveLists = extensionlists.filter(item => {return !item.props.isActive})
     
-    
-    const styleClicked= {
-        backgroundColor : "var(--clicked-nav-btn)", 
-        color : "var(--clicked-btn-font)"
-    };
-
-    const style = {
-        backgroundColor: "var(--bg-nav-btns)",
-        color: "var(--font-color)"
-    };
 
     function toggleActivity(id)
     {
@@ -54,20 +42,25 @@ export default function Main()
 
     function showAll()
     {
-        setShowActive(() => false)
-        setShowInactive(() => false)
+        setActiveTab('All');
     }
 
     function toggleInActive()
     {
-        setShowInactive(() => true)
-        setShowActive(() => false)
+        setActiveTab('Inactive');
     }
     
     function toggleActive()
     {
-        setShowActive(() => true)
-        setShowInactive(() => false)
+        setActiveTab('Active')
+    }
+
+    function returnCurrTab()
+    {
+        return (activeTab === 'All' ? 
+        extensionlists : activeTab === 'Active'? 
+        activeLists : inactiveLists)
+
     }
 
     return(
@@ -75,13 +68,13 @@ export default function Main()
             <nav>
                 <h2>Extensions List</h2>
                 <div className="nav-buttons">
-                    <button id="All-button" onClick={showAll} style={!showActive && !showInactive ? styleClicked : style} >All</button>
-                    <button id="Active-button" onClick =  {toggleActive} style={showActive ? styleClicked : style}>Active</button>
-                    <button id="Inactive-button" onClick={toggleInActive}  style={showInactive ? styleClicked: style}>Inactive</button>                    
+                    <button id="All-button" onClick={showAll} className={activeTab === 'All'? 'styleClicked' : 'styleDefault'} >All</button>
+                    <button id="Active-button" onClick =  {toggleActive} className={activeTab === 'Active'? 'styleClicked' : 'styleDefault'}>Active</button>
+                    <button id="Inactive-button" onClick={toggleInActive}  className={activeTab === 'Inactive'? 'styleClicked' : 'styleDefault'}>Inactive</button>                    
                 </div>
             </nav>
             <section>
-                {showActive? activeLists : showInactive? inactiveLists : extensionlists}
+                {returnCurrTab()}
             </section>
         </main>
     )

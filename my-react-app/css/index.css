@@ -11,7 +11,8 @@
     --bg-nav-btns: hsl(200, 60%, 99%);
     --clicked-nav-btn: hsl(3, 77%, 44%);
     --clicked-btn-font:hsl(200, 60%, 99%)  ;
-    --header-btn:hsl(0, 0%, 93%)
+    --header-btn:hsl(0, 0%, 93%);
+    --btn-hvr: hsl(0, 0%, 93%);
 }
 
 [data-theme = "dark"]{
@@ -23,6 +24,7 @@
     --clicked-nav-btn:hsl(3, 86%, 64%);
     --clicked-btn-font:hsl(225, 23%, 24%) ;
     --header-btn: var(--bg-nav-btns);
+    --btn-hvr:var(--bg-third)
 }
 
 @media (prefers-color-scheme: dark){
@@ -62,6 +64,10 @@ header > button {
     height: 70%;
     width: 45px;
     background-color: var(--header-btn);
+}
+
+header > button:hover{
+    background-color: var(--bg-third);
 }
 
 button > img {
@@ -120,12 +126,8 @@ section {
     width: 257px;
     display: inline-flex;
     justify-content: space-around;
-}
 
-nav-buttons > button {
-    color:white
 }
-
 
 nav {
     display: flex;
@@ -142,6 +144,7 @@ button#Active-button {
 
 div.nav-buttons > button {
     border-radius: 30px;
+    border: solid var(--bg-third) 1px;
 }
 
 button#Inactive-button {
@@ -149,6 +152,23 @@ button#Inactive-button {
     width: 89px;
 }
 
+.styleDefault{
+    background-color: var(--bg-nav-btns);
+    color: var(--font-color);
+}
+
+.styleClicked {
+    background-color : var(--clicked-nav-btn);
+    color : var(--clicked-btn-font);
+}
+
+.styleDefault:hover{
+    background-color: var(--btn-hvr);
+}
+
+.styleClicked:hover{
+    background-color: hsl(3, 71%, 56%);
+}
 
 /*--------------------------Extension-------------------------------------*/
 .Extension {

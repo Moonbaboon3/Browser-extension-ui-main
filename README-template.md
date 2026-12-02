@@ -49,6 +49,8 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ## My process
+- For the nav bar buttons hover and focus properties , i had to drop the react inline styling and rely on css class
+- And I found the 3 boolean react states for dynamic rendering not the best way to do it , so i replaced them with 1 string state 
 
 ### Built with
 
@@ -58,8 +60,7 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - CSS Grid
 - Mobile-first workflow
 - [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+
 
 **Note: These are just examples. Delete this note and replace the list above with your own choices**
 
