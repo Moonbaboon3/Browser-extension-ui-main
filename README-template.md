@@ -36,7 +36,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Add solution URL here](https://github.com/Moonbaboon3/Browser-extension-ui-main)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [Add live site URL here](https://browser-extension-ui-main.vercel.app/)
 
 ## My process
 - I started with basic html design where I choose to set extension widget as react component and header
@@ -53,6 +53,7 @@ Users should be able to:
 - Refactored grid display of section responsible for displaying extension list to gradually move from 3 columns to 2 to 1 when decreasing window size
 - Implemented accessability such as aria-label for extension's image, remove buttons and aria-pressed for navigation buttons.
 - Applied the remaining focus styles of navigation buttons
+- Additionally added a message for notifying empty extension list in case user removes all lists
 - And Viola
 
 ### Built with
