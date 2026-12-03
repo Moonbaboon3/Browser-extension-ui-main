@@ -15,8 +15,6 @@ This is a solution to the [Browser extensions manager UI challenge on Frontend M
   - [Useful resources](#useful-resources)
 - [Author](#author)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
-
 ## Overview
 
 ### The challenge
@@ -32,19 +30,12 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![alt text](image.png)
+![alt text](image-1.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Add solution URL here](https://github.com/Moonbaboon3/Browser-extension-ui-main)
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ## My process
@@ -53,6 +44,7 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Next was adding the functionalities to the navigation buttons "All" , "Active" , "Inactive" using react states
 - The trick was using 3 boolean states and filter extensions using "isActive" field
 - I then tried adjusting the desktop design to match the design image as much as possible from the sizes of widgets to the fontsize 
+- Added a vertical scroll for desktop design section that contains extensions since i found it more useful as the navigation buttons will not disappear if user keep scrolling down
 - Initially I designed the dark theme, then after I implemented style switching and light theme 
 - For the nav bar buttons hover and focus properties , i had to drop the react inline styling I used and rely on css class
 - And I found the 3 boolean react states for dynamic rendering not the best way to do it , so i replaced them with 1 string state (activeTab)
@@ -164,11 +156,8 @@ If you want more help with writing markdown, we'd recommend checking out [The Ma
 - I will focus on practicing accessibility and utilizing css variables more
 
 ### Useful resources
--[Round switch button](https://www.w3schools.com/howto/howto_css_switch.asp) - This helped me ...
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+-[Filtering lists (extension lists) in react js](https://stackoverflow.com/questions/43643877/filtering-a-list-with-react) - This helped me ...
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
 
 ## Author
 

@@ -12,7 +12,7 @@ export default function Header(props)
                     <clipPath id="a"><path fill="#fff" d="M0 0h40v41H0z"/></clipPath>
                 </defs>
             </svg>
-            <button aria-label= {`Switch ${props.theme} theme `}><img src={props.icon} onClick={props.toggleTheme} aria-hidden = {true} ></img></button>
+            <button aria-label= {`Switch ${props.theme} theme `}  onClick={props.toggleTheme} ><img src={props.icon}aria-hidden = {true} ></img></button>
         </header>
     )
 }
