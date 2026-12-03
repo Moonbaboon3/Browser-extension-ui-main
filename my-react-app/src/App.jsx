@@ -30,7 +30,7 @@ export default function App()
     
   return(
 <>
-  <Header toggleTheme = {toggleTheme} icon={getIcon()}/>
+  <Header toggleTheme = {toggleTheme} icon={getIcon()} theme = {theme}/>
   <Main/>
 </>)
 

@@ -13,7 +13,9 @@
     --clicked-nav-btn: hsl(3, 77%, 44%);
     --clicked-btn-font:hsl(200, 60%, 99%)  ;
     --header-btn:hsl(0, 0%, 93%);
-    --btn-hvr: hsl(0, 0%, 93%);
+    --btn-hvr: hsl(215, 36%, 91%);
+    --font-hvr:hsl(224, 18%, 29%);
+    --btn-focus-bg:hsl(0, 0%, 93%);
 }
 
 [data-theme = "dark"]{
@@ -25,7 +27,9 @@
     --clicked-nav-btn:hsl(3, 86%, 64%);
     --clicked-btn-font:hsl(225, 23%, 24%) ;
     --header-btn: var(--bg-nav-btns);
-    --btn-hvr:var(--bg-third)
+    --btn-hvr:var(--bg-third);
+    --btn-focus-bg:hsl(226, 11%, 37%);
+    --font-hvr:var(--font-color)
 }
 
 svg{scale: 0.81;width: 170px;}
@@ -43,6 +47,11 @@ html{
     overflow: hidden;
 }
 
+button:focus-visible {
+  outline: 2px solid hsl(3, 77%, 44%);
+  outline-offset: 2px;
+  background-color: var(--btn-focus-bg);
+}
 /*---------------------------------header------------------------------------*/
 header {
     display: flex;
@@ -150,6 +159,10 @@ div.nav-buttons > button {
     border: solid var(--bg-third) 1px;
 }
 
+div.nav-buttons > button:focus-visible {
+  background-color: var(--btn-focus-bg);
+}
+
 button#Inactive-button {
     margin-left: 6px;
     width: 89px;
@@ -167,6 +180,7 @@ button#Inactive-button {
 
 .styleDefault:hover{
     background-color: var(--btn-hvr);
+    color: var(--font-hvr);
 }
 
 .styleClicked:hover{
@@ -281,13 +295,11 @@ h3#Extension-name {
     font-weight: 700;
 }
 
-button#Remove-button:focus {
-    background-color: var(--bg-third);
-    border-color: hsl(3, 71%, 56%);
-    border-width: 1.7px;
+
+button#Remove-button:focus-visible {
+  background-color: var(--btn-focus-bg);
+  border-color: hsl(3, 71%, 56%);
 }
-
-
 
 .switch {
   display: inline-block;

@@ -76,9 +76,9 @@ export default function Main()
             <nav>
                 <h2>Extensions List</h2>
                 <div className="nav-buttons">
-                    <button id="All-button" onClick={showAll} className={activeTab === 'All'? 'styleClicked' : 'styleDefault'} >All</button>
-                    <button id="Active-button" onClick =  {toggleActive} className={activeTab === 'Active'? 'styleClicked' : 'styleDefault'}>Active</button>
-                    <button id="Inactive-button" onClick={toggleInActive}  className={activeTab === 'Inactive'? 'styleClicked' : 'styleDefault'}>Inactive</button>                    
+                    <button id="All-button" onClick={showAll} aria-pressed = {activeTab === 'All'} className={activeTab === 'All'? 'styleClicked' : 'styleDefault'} >All</button>
+                    <button id="Active-button" onClick = {toggleActive} aria-pressed = {activeTab === 'Active'} className={activeTab === 'Active'? 'styleClicked' : 'styleDefault'}>Active</button>
+                    <button id="Inactive-button" onClick={toggleInActive} aria-pressed = {activeTab === 'Inactive'}  className={activeTab === 'Inactive'? 'styleClicked' : 'styleDefault'}>Inactive</button>                    
                 </div>
             </nav>
             <section>
